@@ -4,7 +4,7 @@ package org.example;
 import java.util.Arrays;
 import java.util.Scanner;
 
-public class Solution {
+public class AggressiveCows {
 
     public static boolean ispossible(int[] arr, int k, int least) {
 
